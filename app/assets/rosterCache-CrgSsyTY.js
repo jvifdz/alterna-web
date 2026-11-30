@@ -1,0 +1,1 @@
+import{gt as e}from"./index-CrCNM3xi.js";var t=new e(8,12e4),n=8,r=12e4,i=new Map,a=(e,t,n,r)=>`${e}|${t}|${n}|${r}`;function o(e){let t=i.get(e);return t&&{shifts:t.shifts,stale:Date.now()-t.at>r}}function s(e,t){for(i.delete(e),i.set(e,{shifts:t,at:Date.now()});i.size>n;)i.delete(i.keys().next().value)}function c(){i.clear(),t.clear()}export{s as a,a as i,o as n,t as r,c as t};
