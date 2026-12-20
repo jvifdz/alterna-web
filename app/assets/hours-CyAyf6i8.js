@@ -1,3 +1,0 @@
-import{V as e,_ as t,k as n,v as r,z as i}from"./Icon-CpbcgCri.js";function a(e){let i=n(e);return{from:i,to:t(r(i,1),-1)}}function o(e){return(Math.round(e*100)/100).toLocaleString(i,{maximumFractionDigits:2})}function s(e){let t=typeof e==`number`?o(e):e;return typeof e==`string`&&/^[=+\-@\t\r]/.test(t)&&(t=`'${t}`),/[;"\n\r]/.test(t)?`"${t.replace(/"/g,`""`)}"`:t}function c(t){return`﻿`+[[e(`lib.csv.person`),e(`lib.csv.hours`),e(`lib.csv.night`),e(`lib.csv.sunday`),e(`lib.csv.shifts`)],...t.members.map(e=>[e.displayName,e.totalHours,e.nightHours,e.sundayHolidayHours,e.shiftCount]),[e(`lib.csv.total`),t.total.totalHours,t.total.nightHours,t.total.sundayHolidayHours,t.total.shiftCount]].map(e=>e.map(s).join(`;`)).join(`\r
-`)+`\r
-`}export{c as n,a as r,o as t};
